@@ -11,3 +11,10 @@ coverage/
 chroma_data/
 *.db
 *.sqlite
+
+# secrets and exported user rows
+.env
+.env.*
+!.env.example
+!.env.tier1
+users.csv
